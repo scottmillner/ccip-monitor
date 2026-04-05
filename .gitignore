@@ -1,0 +1,12 @@
+# Rust
+monitor/target/
+
+# Foundry
+contracts/out/
+contracts/cache/
+
+# Environment
+.env
+
+# Context
+CONTEXT.md
